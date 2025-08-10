@@ -1,0 +1,14 @@
+{
+  "contact": "NguyenQuangNam - r/place",
+  "templates": [
+    {
+      "name": "Cờ Việt Nam 30×20",
+      "sources": ["https://ibb.co/R4Dhfk0Y"],
+      "x": 0,
+      "y": 0,
+      "width": 30,
+      "height": 20,
+      "opacity": 0.7
+    }
+  ]
+}
